@@ -1,4 +1,4 @@
-# Reference list for art-provenance-check: 291 people, built 2026-10-04
+# Reference list for art-provenance-check: 291 people, built 2026-11-01
 # Source: Wikidata (CC0), query in data/build_reference_list.py
 # Each entry is a research hint for provenance research, not a judgement about a person.
 wikidata;name;aliases;born;died;description;source_status;category
@@ -13,7 +13,7 @@ Q3609940;Alessandro Contini-Bonacossi;Alessandro Contini Bonacossi | Conte Aless
 Q16558664;Alessandro Morandotti;Alesandro Morandotti | Dr Alexander Morandotti;1909;1979;Italian art dealer (1909-1979);aliu;in ALIU-Berichten genannt (1944–1946)
 Q56218741;Alexander Ball;A. Ball | A.&R. Ball | A.R. Ball | Alex Ball;;;Art dealer;aliu;in ALIU-Berichten genannt (1944–1946)
 Q1740997;Alexander Kreuter;A. Kreuter | Geheimrat A. Kreuter | Geheimrat Kreuter;1886;1977;German businessman, Nazi SS 1886-1977;aliu;in ALIU-Berichten genannt (1944–1946)
-Q86533;Alexander Langsdorff;Alexander Dietrich Langsdorff;1898;1946;German archaeologist and prehistorian, Nazi party, Kunstschutz (1898–1946);aliu;in ALIU-Berichten genannt (1944–1946)
+Q86533;Alexander Langsdorff;Alexander Dietrich Langsdorff | Sandro;1898;1946;German archaeologist and prehistorian, Nazi party, Kunstschutz (1898–1946);aliu;in ALIU-Berichten genannt (1944–1946)
 Q138527173;Alexandre Popoff;Alexandre Alexandrovich Popoff;;;Russian born French art dealer (b. 1885);aliu;in ALIU-Berichten genannt (1944–1946)
 Q84510192;Alfred Bödeker;Alfred Boedecker | Alfred Boedeker;;;art dealer;aliu;in ALIU-Berichten genannt (1944–1946)
 Q71987689;Alfred Daber;;1950;;art dealer;aliu;in ALIU-Berichten genannt (1944–1946)
@@ -50,9 +50,9 @@ Q824677;Bernhard A. Böhmer;Bernard Aloysius Böhmer | Bernhard A. Boehmer | Ber
 Q15455396;Bernhard Degenhart;Degenhart, Dr Bernard;1907;1999;art historian, museum director and ERR member (Nazi looting organisation) 1907-1999;aliu;in ALIU-Berichten genannt (1944–1946)
 Q825450;Bernhard Koehler;Bernhard Köhler;1849;1927;German art collector (1849-1927);restitution;Bezug zu Entziehungs- oder Restitutionsfall
 Q89582;Bruno Lohse;Wilhelm Peter Bruno Lohse;1911;2007;German Nazi art dealer, chief art looter in Paris for Hermann Göring, ERR;aliu | restitution;in ALIU-Berichten genannt (1944–1946) | Bezug zu Entziehungs- oder Restitutionsfall
-Q1037482;Carl Diesch;Carl Hermann Kaulfuss-Diesch | Karl Diesch;1880;1957;German librarian (1880-1957);aliu;in ALIU-Berichten genannt (1944–1946)
+Q1037482;Carl Diesch;Carl Hermann Kaulfuss-Diesch | Karl Diesch | Karl Hermann Kaulfuß;1880;1957;German librarian (1880-1957);aliu;in ALIU-Berichten genannt (1944–1946)
 Q1039808;Carl Montag;Charles Montag;1880;1956;Swiss and French painter and art dealer (1880-1956);aliu;in ALIU-Berichten genannt (1944–1946)
-Q17278554;Carl Schellenberg;Dr. Karl Schellenberg;1898;1968;German art historian (1898-1968);aliu;in ALIU-Berichten genannt (1944–1946)
+Q17278554;Carl Schellenberg;Carl Paul Otto Schellenberg | Dr. Karl Schellenberg | Karl Schellenberg;1898;1968;German art historian (1898-1968);aliu;in ALIU-Berichten genannt (1944–1946)
 Q61662;Carl Sternheim;William Adolf Carl Sternheim;1878;1942;German writer and art collector (1878-1942);verfolgung;dokumentierte NS-Verfolgung (§ 44 KGSG)
 Q35269258;Carlos Jahn;Carlo Jahn | Jahn Carlos;;;German art dealer, Nazi;aliu;in ALIU-Berichten genannt (1944–1946)
 Q17278484;Catalina von Pannwitz;Catalina Carolina Friedericke Georgine Roth | Frau von Pannwitz;1876;1959;Dutch-German art collector (1876-1959);verfolgung | restitution;dokumentierte NS-Verfolgung (§ 44 KGSG) | Bezug zu Entziehungs- oder Restitutionsfall
@@ -73,13 +73,13 @@ Q19753824;Eduard Plietzsch;Eduard Plietsch | Eduard Plietzseh | Jan Altenburg | 
 Q1290744;Eduard von der Heydt;Baron Eduard von der Heydt | Baron von der Heydt | Eduard Freiherr von der Heydt;1882;1964;banker, art collector, Nazi (1882-1964);aliu;in ALIU-Berichten genannt (1944–1946)
 Q43301751;Edward Speelman;Edward Joseph Speelman | Edward Speelman, Ltd.;1910;1994;British art dealer (1910-1994);restitution;Bezug zu Entziehungs- oder Restitutionsfall
 Q47153510;Elfriede Langeloh;Frau Langeloh;;;German art dealer active in France;aliu;in ALIU-Berichten genannt (1944–1946)
-Q96297;Emil Georg Bührle;Buehrle | E.G. Bührle | Emil Buehrle | Emil Bührle | Emil Georg Buehrle;1890;1956;Swiss businessman of German origin, arms industrialist and art collector (1890-1956);aliu;in ALIU-Berichten genannt (1944–1946)
+Q96297;Emil Georg Bührle;Buehrle | E.G. Bührle | Emil Buehrle | Emil Bührle | Emil G. Bührle | Emil Georg Buehrle;1890;1956;Swiss businessman of German origin, arms industrialist and art collector (1890-1956);aliu;in ALIU-Berichten genannt (1944–1946)
 Q99038;Emil Kunze;Dr. Prof Emil Kunze;1901;1994;German archaeologist (1901-1994);aliu;in ALIU-Berichten genannt (1944–1946)
 Q96178;Emil Puhl;Emil Johann Puhl | Emil Johann Rudolf Puhl;1889;1962;German Nazi banker, VP Deutsche Bank,BIS, convicted of war crimes at Nuremberg (1889-1962);aliu;in ALIU-Berichten genannt (1944–1946)
 Q1350820;Erhard Göpel;Dr. E. Göpel | Erhard Goepel | Goepel | Goepel, Dr Erhard;1906;1966;German art historian, Hitler's Linz agent (1906-1966);aliu;in ALIU-Berichten genannt (1944–1946)
 Q123054912;Erich Schiffman;;;;Austrian businessman and spy (b.1920);aliu;in ALIU-Berichten genannt (1944–1946)
 Q55104322;Erik Berger;Dr. Erik Berger | Dr. Erik Burg Berger | Eric Burg Berger;;;art dealer;aliu;in ALIU-Berichten genannt (1944–1946)
-Q28870269;Erika Hanfstaengl;;1912;2003;German art historian involved in art looting (1912-2003);aliu;in ALIU-Berichten genannt (1944–1946)
+Q28870269;Erika Hanfstaengl;Erika Hanfstaengl-Grokenberger;1912;2003;German art historian involved in art looting (1912-2003);aliu;in ALIU-Berichten genannt (1944–1946)
 Q18221525;Ernest Brummer;Brummer, E.;1891;1964;archeologist, gallery owner, and collector (1891-1964);aliu;in ALIU-Berichten genannt (1944–1946)
 Q72127;Ernst Boepple;;1887;1950;German Nazi Bavarian minister of culture, general, convicted war criminal (1887-1950);aliu;in ALIU-Berichten genannt (1944–1946)
 Q1357676;Ernst Buchner;;1892;1962;German art historian, director of the Bavarian State Paintings Collection during the Third Reich (1933-1945), and postwar (1953-1957);aliu;in ALIU-Berichten genannt (1944–1946)
@@ -93,9 +93,9 @@ Q11921706;Federico Gentili Di Giuseppe;Frederico Gentili di Giuseppe;1868;1940;I
 Q457663;Felix Kersten;Eduard Alexander Felix Kersten | Eduard Alexander-Felix Kersten | Kersten, Eduard Alexander-Felix;1898;1960;Finnish masseur for Heinrich Himmler (1898-1960);aliu;in ALIU-Berichten genannt (1944–1946)
 Q1403596;Felix Kuetgens;Dr Kuetgens | Kuetgens | Kuetgens, Dr Felix;1890;1976;German art historian and museum director (1890-1976);aliu;in ALIU-Berichten genannt (1944–1946)
 Q97693098;Ferruccio Asta;Asta, Ferruccio;1900;1952;Italian art dealer (1900-1952);aliu;in ALIU-Berichten genannt (1944–1946)
-Q1446452;Franz Catzenstein;Francis Matthiesen | Franz Zatzenstein, Berlin | Galerie Matthiesen | Zatzenstein;1898;1963;German art dealer (1898-1963);restitution;Bezug zu Entziehungs- oder Restitutionsfall
+Q1446452;Franz Catzenstein;Francis M. Matthiesen | Francis Matthiesen | Franz Matthiesen | Franz Zatzenstein, Berlin | Franz Zatzenstein-Matthiesen | Galerie Matthiesen | Zatzenstein;1898;1963;German art dealer (1898-1963);restitution;Bezug zu Entziehungs- oder Restitutionsfall
 Q1447791;Franz Kieslinger;Dr Franz Kieslinger | Dr. Kiesslinger | Kiesslinger;1891;1955;Austrian art historian and businessman involved in looting with the Dienststelle Mühlmann;aliu;in ALIU-Berichten genannt (1944–1946)
-Q15810322;Franz Wolff-Metternich;Franz Florentin Maria Graf Wolff-Metternich zur Gracht | Franz von Wolff-Metternich | Franziskus Graf Wolff Metternich zur Gracht | Graf Franz Wolff-Metternich;1893;1978;"German art historian (1893-1978) ; affiant in Hostages Trial (NMT 7)";aliu;in ALIU-Berichten genannt (1944–1946)
+Q15810322;Franz Wolff-Metternich;Franz Florentin Maria Graf Wolff-Metternich zur Gracht | Franz von Wolff-Metternich | Franziskus Graf Wolff Metternich zur Gracht | Graf Franz Wolff-Metternich | Reichsgraf Franz Florentin Maria Wolff-Metternich zur Gracht;1893;1978;"German art historian (1893-1978) ; affiant in Hostages Trial (NMT 7)";aliu;in ALIU-Berichten genannt (1944–1946)
 Q47152433;Frau Maria Gillhausen,;Frau Maria Gillhausen | Maria Gillhausen;;;German art dealer;aliu;in ALIU-Berichten genannt (1944–1946)
 Q67200644;Frau Wismer May;Frau May | May, Fr. (Frau) | Mrs Wismer May;1904;;art dealer, intermediary (b.1904);aliu;in ALIU-Berichten genannt (1944–1946)
 Q33315010;Frederick Mont;A.F. Mondschein | Adolf Fritz Mondschein | F. Mondschein | Frederick (Adolf Fritz) Mont (Mondschein) | Frederick Mondschein | Frederick Mont, Inc | Frederick, Dr. Mont | Frederik Mont | Fritz Mondschein | Frtis Mondschein | Mondschein | Mont Inc. | frederick Mont;1894;1994;Austrian art dealer, owner of Frederick Mont Inc in NY and Galerie Sanct Lucas in Vienna (1894-1994);restitution;Bezug zu Entziehungs- oder Restitutionsfall
@@ -141,7 +141,7 @@ Q47531169;Hans Martin Sauermann;Hans Sauermann | Sauermann, Dr Hans Martin;1885;
 Q95937;Hans Posse;Dr. Hans Posse | Posse, Prof Dr Hans;1879;1942;"German art historian, Hitler's special representative for planned ""Führermuseum"" in Linz, Austria";aliu | restitution;in ALIU-Berichten genannt (1944–1946) | Bezug zu Entziehungs- oder Restitutionsfall
 Q122861473;Hans Reger;;;;German museum director, Sonderauftrag Linz;aliu;in ALIU-Berichten genannt (1944–1946)
 Q56808059;Hans Schedelmann;Schedelmann;1894;1948;Art dealer;aliu;in ALIU-Berichten genannt (1944–1946)
-Q19997532;Hans Schneider;Dr. Hans Schneider;1888;1953;Swiss-Dutch art historian, dealer and curator of the Mauritshuis at The Hague (1888-1953);aliu;in ALIU-Berichten genannt (1944–1946)
+Q19997532;Hans Schneider;Dr. Hans Schneider | Hans Schneider-Christ;1888;1953;Swiss-Dutch art historian, dealer and curator of the Mauritshuis at The Hague (1888-1953);aliu;in ALIU-Berichten genannt (1944–1946)
 Q19753899;Hans Tintelnot;Hans Julius Leonhard Wilhelm August Tintelnot;1909;1970;German art historian, Nazi party member;aliu;in ALIU-Berichten genannt (1944–1946)
 Q19661388;Hans Wendland;Dr. Hans Otto Carl Wendland | Hans Adolf Wendland | Hans Otto Carl Wendland;1880;1972;German art dealer, dealt in looted art in France (1880-1965);aliu | restitution;in ALIU-Berichten genannt (1944–1946) | Bezug zu Entziehungs- oder Restitutionsfall
 Q66102218;Hans Wetzlar;;;1977;Dutch art dealer (died 1977);aliu;in ALIU-Berichten genannt (1944–1946)
@@ -192,7 +192,7 @@ Q1731388;Karl Haberstock;;1878;1956;German art dealer, WWII art looter (1878-195
 Q110482630;Karl Kress;;1900;;German photographer for the E.R.R. (1900-;aliu;in ALIU-Berichten genannt (1944–1946)
 Q105306335;Karl Legat;K. A. Legat;1902;1953;German art dealer resident in Holland (1902-1953);aliu;in ALIU-Berichten genannt (1944–1946)
 Q56806405;Karl Polhammer;Dr. Karl Polhammer | Karl Pollhammer | Prof Dr Karl Polhammer;;;Austrian art historian and picture restorer involved in looting;aliu;in ALIU-Berichten genannt (1944–1946)
-Q29001878;Karl W. Bümming;Carl Bümming | Carl W. Buemming | Karl Buemming;1899;1963;German art dealer (1899-1963);aliu;in ALIU-Berichten genannt (1944–1946)
+Q29001878;Karl W. Bümming;Carl Bümming | Carl W. Buemming | Carl W. Bümming | Karl Buemming;1899;1963;German art dealer (1899-1963);aliu;in ALIU-Berichten genannt (1944–1946)
 Q1729833;Karl-Heinz Clasen;Karl Heinz Clasen;1883;1979;German art historian and Nazi party member (1883-1979);aliu;in ALIU-Berichten genannt (1944–1946)
 Q66087839;Klara Veraguth;Frau Veraguth;;;Swiss art collector and art dealer;aliu;in ALIU-Berichten genannt (1944–1946)
 Q1745143;Klaus Graf von Baudissin;Dr Wolf von Baudissin | Klaus Baudissin | Klaus Graf Baudissin | Klaus Wulf Sigesmund Graf von Baudissin | Klaus Wulf Sigesmund von Baudissin | Klaus von Baudissin | von Baudissin, Graf , Dr Wolf;1891;1961;German art historian, Nazi, museum director (1891–1961);aliu;in ALIU-Berichten genannt (1944–1946)
@@ -219,8 +219,8 @@ Q95753319;Margot Jansson;;1895;;Swedish born art dealer in France for Deutsche R
 Q15058864;Marguerite Fould;Madame Edgard Stern, Paris | Marguerite Louise Delphine Stern (Fould) | Marguerite Stern | Marguerite Stern (born Fould) | Marguerite Stern, geb. Fould | Marguerite Stern, née Fould;1866;1956;French painter and art collector (1886-1956);verfolgung | restitution;dokumentierte NS-Verfolgung (§ 44 KGSG) | Bezug zu Entziehungs- oder Restitutionsfall
 Q1308305;Maria Almas-Dietrich;Maria Dietrich | Mme Maria Dietrich;1892;1971;art dealer, personal friend of Hitler (1892-1971);aliu;in ALIU-Berichten genannt (1944–1946)
 Q51828076;Maria Schmidlin;Frau Schmidlin;;;German art dealer on ALIU Red Flag list;aliu;in ALIU-Berichten genannt (1944–1946)
-Q90927;Marianne Breslauer;Marianne Breslauer Feilchenfeldt | Marianne Breslauer-Feilchenfeldt | Marianne Feilchenfeldt;1909;2001;German photographer and art dealer (1909-2001);restitution;Bezug zu Entziehungs- oder Restitutionsfall
-Q100708933;Martin Fabiani;;1899;1989;French art dealer (1899-1989);aliu;in ALIU-Berichten genannt (1944–1946)
+Q90927;Marianne Breslauer;Marianne Alice Breslauer | Marianne Breslauer Feilchenfeldt | Marianne Breslauer-Feilchenfeldt | Marianne Feilchenfeldt | Marianne Feilchenfeldt-Breslauer;1909;2001;German photographer and art dealer (1909-2001);restitution;Bezug zu Entziehungs- oder Restitutionsfall
+Q100708933;Martin Fabiani;;1899;1989;French art dealer (1899–1989);aliu;in ALIU-Berichten genannt (1944–1946)
 Q84435384;Maurice Lagrand;;;;art dealer, principal buyer and agent for Joseph Mühlmann at Paris;aliu;in ALIU-Berichten genannt (1944–1946)
 Q1912453;Max Emden;Max J. Emden | Max James Emden;1874;1940;German Jewish merchant and art collector, persecuted by Nazis because Jewish (1874-1940);verfolgung | restitution;dokumentierte NS-Verfolgung (§ 44 KGSG) | Bezug zu Entziehungs- oder Restitutionsfall
 Q62110;Max J. Friedländer;M.J. Friedländer | Max Friedlander | Max Jacob Friedländer | Max Jakob Friedländer;1867;1958;German curator and art historian (1867-1958);aliu;in ALIU-Berichten genannt (1944–1946)
@@ -241,9 +241,9 @@ Q213615;Otto Abetz;Heinrich Otto Abetz | Otto Friedrich Abetz;1903;1958;Nazi Ger
 Q19754058;Otto Kallir;Otto Kallir-Nirenstein | Otto Nirenstein;1894;1978;Art dealer and publisher (1894-1978);restitution;Bezug zu Entziehungs- oder Restitutionsfall
 Q47310686;Paul Cailleux;Marquis de Cayeux de Senarpont | Paul de Cailleux | Paul de Cayeux;1884;1964;French art dealer (1884-1964);aliu;in ALIU-Berichten genannt (1944–1946)
 Q30010447;Paul Graupe;;1881;1953;antiquarian bookseller and art dealer (1881-1953);aliu;in ALIU-Berichten genannt (1944–1946)
-Q13512883;Paul Lindpaintner;Otto Paul Lindpaintner | Otto Paul Lindpaintner d'Almeida;1883;1969;German tennis player and art dealer (1883-1969);aliu;in ALIU-Berichten genannt (1944–1946)
+Q13512883;Paul Lindpaintner;Otto Paul Lindpaintner | Otto Paul Lindpaintner d'Almeida | Paul Anton Maria Lindpaintner d’Almeida;1883;1969;German tennis player and art dealer (1883-1969);aliu;in ALIU-Berichten genannt (1944–1946)
 Q27908664;Paul Pétridès;O. Petrides | O. Pétridès | Paul Constantin Pétridès | Paul Petrides;1901;1993;art dealer and art collector (1901-1993), convicted of selling stolen paintings;aliu | restitution;in ALIU-Berichten genannt (1944–1946) | Bezug zu Entziehungs- oder Restitutionsfall
-Q560643;Paul Rosenberg;;1881;1959;French art dealer (1881-1959);restitution;Bezug zu Entziehungs- oder Restitutionsfall
+Q560643;Paul Rosenberg;;1881;1959;French art dealer (1881–1959);restitution;Bezug zu Entziehungs- oder Restitutionsfall
 Q60741;Philipp von Hessen;Hessen, Philipp von, Landgraf | Philipp Prinz von Hessen | Philipp de Hesse-Kassel | Philipp von Hessen-Kassel | Philipp von Hessen-Kassel-Rumpenheim | Philipp von Hessen-Rumpenheim | Prince Philipp, Landgrave of Hesse;1896;1980;German prince, head of the Electoral House of Hesse and member of the Nazi Party (1896-1980);aliu;in ALIU-Berichten genannt (1944–1946)
 Q54913140;Pierre Cailler;Pierre Caillier;1901;1971;publisher art books, catalogue raisonne (1901-1971);aliu;in ALIU-Berichten genannt (1944–1946)
 Q60404899;Pierre Landry;;;;French art dealer during the German occupation of France;aliu;in ALIU-Berichten genannt (1944–1946)
@@ -287,9 +287,9 @@ Q109743313;Wilhelm Jacob Mohnen;Wilhelm Mohnen;;;German art dealer and espionage
 Q9374501;Wilhelm Palezieux;Wilhelm Ernst Palezieux | Wilhelm-Ernst von Palezieux;1906;1955;Swiss architect, employed by Nazis in Poland;aliu;in ALIU-Berichten genannt (1944–1946)
 Q139827119;Willy Auping;Willy Auping Jr.;;;Dutch curator (d. 1947);aliu;in ALIU-Berichten genannt (1944–1946)
 Q63604522;Wolff Braumüller;Braumüller | Dr Wolff Braumueller | Wolff Braumueller;;;German member of ERR Nazi art looting organisation in Paris;aliu;in ALIU-Berichten genannt (1944–1946)
-Q19754149;Wolfgang Fritz Volbach;Wolfgang Volbach;1892;1988;German art historian;aliu;in ALIU-Berichten genannt (1944–1946)
+Q19754149;Wolfgang Fritz Volbach;Wolfgang Friedrich Volbach | Wolfgang Volbach;1892;1988;German art historian;aliu;in ALIU-Berichten genannt (1944–1946)
 Q141338411;Wolfgang Krueger;Wolfgang Krüger;;;director of Lepke auction house, Berlin;aliu;in ALIU-Berichten genannt (1944–1946)
 Q30034424;Yves Perdoux;Ives Perdoux;1875;1952;French art dealer investigated for collaboration in WWII (1875-1952);aliu;in ALIU-Berichten genannt (1944–1946)
 Q47310070;Zacharie Birtschansky;Birtchansky|Birchansky|Zacharia Birchansky | Zacharias Birtschansky | Zacharie Birtshansky;1889;1961;French art dealer (1889-1961);aliu | restitution;in ALIU-Berichten genannt (1944–1946) | Bezug zu Entziehungs- oder Restitutionsfall
 Q57268310;Étienne Ader;Ader, Etienne | Maître Étienne Ade | Étienne Jean Ader;1903;1993;French art dealer and auctionneer (1912-;aliu;in ALIU-Berichten genannt (1944–1946)
-Q20730464;Étienne Bignou;Bignou | Bignou Galerie | Bignou Gallery | Bignou's | E. Bignou | Etienne Bignou | Galerie Bignou | Inc. Bignou Gallery | Mr. Bignou | e. bignou | etienne bignou;1891;1950;French art dealer (1891-1950);aliu | restitution;in ALIU-Berichten genannt (1944–1946) | Bezug zu Entziehungs- oder Restitutionsfall
+Q20730464;Étienne Bignou;Bignou | Bignou Galerie | Bignou Gallery | Bignou's | E. Bignou | Etienne Bignou | Galerie Bignou | Inc. Bignou Gallery | Mr. Bignou | e. bignou | etienne bignou;1891;1950;French art dealer (1891–1950);aliu | restitution;in ALIU-Berichten genannt (1944–1946) | Bezug zu Entziehungs- oder Restitutionsfall
