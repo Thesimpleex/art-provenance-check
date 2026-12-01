@@ -1,4 +1,4 @@
-# Reference list for art-provenance-check: 291 people, built 2026-11-01
+# Reference list for art-provenance-check: 291 people, built 2026-12-01
 # Source: Wikidata (CC0), query in data/build_reference_list.py
 # Each entry is a research hint for provenance research, not a judgement about a person.
 wikidata;name;aliases;born;died;description;source_status;category
@@ -59,7 +59,7 @@ Q17278484;Catalina von Pannwitz;Catalina Carolina Friedericke Georgine Roth | Fr
 Q123054632;Charles Koninckx;Charles Georges Koninckx;;;Belgian;aliu;in ALIU-Berichten genannt (1944–1946)
 Q19822490;Christoph Bernoulli;Carl Christoph Friedrich Bernoulli;1897;1981;Swiss art dealer and art historian (1897-1981);aliu;in ALIU-Berichten genannt (1944–1946)
 Q15143412;Cornelius Gurlitt;Rolf Nikolaus Cornelius Gurlitt;1932;2014;German art collector (1932–2014), son of Hitler's art dealer Hildebrand Gurlitt;restitution;Bezug zu Entziehungs- oder Restitutionsfall
-Q112450;Curt Glaser;Kurt Glaser;1879;1943;German Jewish art historian and art collector persecuted by Nazis, refugee (1879-1943);verfolgung | restitution;dokumentierte NS-Verfolgung (§ 44 KGSG) | Bezug zu Entziehungs- oder Restitutionsfall
+Q112450;Curt Glaser;Kurt Glaser;1879;1943;German Jewish art historian and art collector persecuted by Nazis, refugee (1879–1943);verfolgung | restitution;dokumentierte NS-Verfolgung (§ 44 KGSG) | Bezug zu Entziehungs- oder Restitutionsfall
 Q16855618;César Mange de Hauke;Cesar Mange de Haucke | Cesar Monge de Haucke | César M. de Hauke | César de Hauke | de Haucke;1900;1965;art dealer and historian (1900–1965);aliu;in ALIU-Berichten genannt (1944–1946)
 Q2274956;Daniël George van Beuningen;D.G. van Beuningen | Daniel George van Beuningen;1877;1955;Dutch coal businessman, art collector, and philanthropist (1877-1955);aliu;in ALIU-Berichten genannt (1944–1946)
 Q94516264;Daniël Wolf;Daniel Wolf;1898;1943;Dutch businessman (and pledgeholder for works looted by Nazis in WWII) (1898-1943);restitution;Bezug zu Entziehungs- oder Restitutionsfall
@@ -116,7 +116,7 @@ Q123091326;Gerhard Fritze;;;;German banker;aliu;in ALIU-Berichten genannt (1944�
 Q1512684;Gerhard Utikal;;1912;1982;head of Einsatzstab Reichsleiter Rosenberg looting organisation (1912-1982);aliu;in ALIU-Berichten genannt (1944–1946)
 Q214993;Gerhard Wolf;Dr Gerhard Wolf;1896;1971;German diplomat, Nazi party member (1896-1971);aliu;in ALIU-Berichten genannt (1944–1946)
 Q1515139;Gert Adriani;Gerd Adriani;1908;1989;"German art historian; director of Kunsthistorisches Museum, Vienna (1908-1989)";aliu;in ALIU-Berichten genannt (1944–1946)
-Q125423735;Giorgio Sangiorgi;;1886;;Italian art dealer (1886–1960);aliu;in ALIU-Berichten genannt (1944–1946)
+Q125423735;Giorgio Sangiorgi;;1886;1960;Italian art dealer (1886–1960);aliu;in ALIU-Berichten genannt (1944–1946)
 Q58097786;Gisela Limberger;;1893;;Göring's private secretary (1893-1980);aliu;in ALIU-Berichten genannt (1944–1946)
 Q47035126;Gottfried Tanner;;;;Swiss art dealer, president Swiss art dealers association (1880–1958);aliu;in ALIU-Berichten genannt (1944–1946)
 Q17277888;Gottlieb Friedrich Reber;Dr. G.F. Reber | G.F., Dr. Reber | Gottlieb Friedrich Reber Dr. | Gottlieb Friedrich, Dr. Reber | Gottlieb Reber | J.F., Dr. Reber;1880;1959;Swiss art dealer and art collector (1880-1959);aliu;in ALIU-Berichten genannt (1944–1946)
@@ -135,7 +135,6 @@ Q57472;Hans Heinrich Lammers;Hans Lammers | Heinrich Lammers;1879;1962;German ju
 Q59715867;Hans Hellmut Klihm;Dr. Hans Hellmut Klihm | Hans Klihm | Hans Klim;1917;1980;German art dealer;aliu;in ALIU-Berichten genannt (1944–1946)
 Q56598743;Hans Herbst;"""Johann"" Herbst | Dr. Hans Herbst";;;Director of the Dorotheum auction house in Vienna;aliu;in ALIU-Berichten genannt (1944–1946)
 Q1580489;Hans Joachim Apffelstaedt;Apfelstädt, Dr. Hans Joachim | Hanns Joachim Apffelstaedt | Hans Joachim Apfelstaedt | Hans-Joachim Apffestaedt;1902;1944;German art historian (1902-1944);aliu;in ALIU-Berichten genannt (1944–1946)
-Q18704516;Hans Lange;Hans W Lange | Hans W. Lange | Hans Walter Lange | Hans Wolfgang Lange;1904;1945;Nazi era art dealer, auction house owner involved in works of art acquired in occupied countries (1904–1945);aliu | restitution;in ALIU-Berichten genannt (1944–1946) | Bezug zu Entziehungs- oder Restitutionsfall
 Q108711277;Hans Ludwig Larsen;H.L. Larsen;1892;1937;Dutch art collector of Wassenaar (1892-1937) whose family was persecuted by the Nazis because Jewish;verfolgung | restitution;dokumentierte NS-Verfolgung (§ 44 KGSG) | Bezug zu Entziehungs- oder Restitutionsfall
 Q47531169;Hans Martin Sauermann;Hans Sauermann | Sauermann, Dr Hans Martin;1885;1961;German art dealer (1885 - 1961);aliu;in ALIU-Berichten genannt (1944–1946)
 Q95937;Hans Posse;Dr. Hans Posse | Posse, Prof Dr Hans;1879;1942;"German art historian, Hitler's special representative for planned ""Führermuseum"" in Linz, Austria";aliu | restitution;in ALIU-Berichten genannt (1944–1946) | Bezug zu Entziehungs- oder Restitutionsfall
@@ -143,6 +142,7 @@ Q122861473;Hans Reger;;;;German museum director, Sonderauftrag Linz;aliu;in ALIU
 Q56808059;Hans Schedelmann;Schedelmann;1894;1948;Art dealer;aliu;in ALIU-Berichten genannt (1944–1946)
 Q19997532;Hans Schneider;Dr. Hans Schneider | Hans Schneider-Christ;1888;1953;Swiss-Dutch art historian, dealer and curator of the Mauritshuis at The Hague (1888-1953);aliu;in ALIU-Berichten genannt (1944–1946)
 Q19753899;Hans Tintelnot;Hans Julius Leonhard Wilhelm August Tintelnot;1909;1970;German art historian, Nazi party member;aliu;in ALIU-Berichten genannt (1944–1946)
+Q18704516;Hans W. Lange;Hans Lange | Hans W Lange | Hans Walter Lange | Hans Wolfgang Lange;1904;1945;Nazi era art dealer, auction house owner involved in works of art acquired in occupied countries (1904–1945);aliu | restitution;in ALIU-Berichten genannt (1944–1946) | Bezug zu Entziehungs- oder Restitutionsfall
 Q19661388;Hans Wendland;Dr. Hans Otto Carl Wendland | Hans Adolf Wendland | Hans Otto Carl Wendland;1880;1972;German art dealer, dealt in looted art in France (1880-1965);aliu | restitution;in ALIU-Berichten genannt (1944–1946) | Bezug zu Entziehungs- oder Restitutionsfall
 Q66102218;Hans Wetzlar;;;1977;Dutch art dealer (died 1977);aliu;in ALIU-Berichten genannt (1944–1946)
 Q57437;Heinrich Hoffmann;Heinrich Hoffman | Heinrich hoffmann;1885;1957;German photographer, personal photographer of Adolf Hitler (1885-1957);aliu;in ALIU-Berichten genannt (1944–1946)
