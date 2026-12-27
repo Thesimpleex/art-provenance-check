@@ -133,6 +133,7 @@ Requires Python 3.9 or later. Dependencies are NumPy, SciPy and Pillow; the PDF 
 To install the command-line tools as well (`art-provenance-check`, `art-printcheck`, `art-provenance-app`):
 
 ```bash
+python3 -m pip install --upgrade pip   # the pip shipped with macOS is too old for the next step
 pip install -e .
 ```
 
@@ -143,7 +144,7 @@ pip install -e .
 - were investigated by the Art Looting Investigation Unit (ALIU, 1944–1946), or
 - are on the Wikidata focus list "WikiProject Provenance" and have a documented link to Nazi plunder, "Aryanization", restitution, or Nazi persecution.
 
-Name variants (German and English aliases) and life dates are included. A GitHub Action rebuilds the list on the first of every month and commits it only if the content changed; it aborts if the new list is empty or noticeably smaller than the current one. To rebuild it yourself (requires internet access):
+Name variants (German and English aliases) and life dates are included. Only dates that Wikidata gives to the exact year are used. A GitHub Action rebuilds the list on the first of every month and commits it only if the content changed; it aborts if the new list is empty or noticeably smaller than the current one. To rebuild it yourself (requires internet access):
 
 ```bash
 python3 data/build_reference_list.py
