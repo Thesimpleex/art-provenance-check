@@ -1,4 +1,4 @@
-# Reference list for art-provenance-check: 291 people, built 2026-12-01
+# Reference list for art-provenance-check: 291 people, built 2026-12-27
 # Source: Wikidata (CC0), query in data/build_reference_list.py
 # Each entry is a research hint for provenance research, not a judgement about a person.
 wikidata;name;aliases;born;died;description;source_status;category
@@ -16,8 +16,8 @@ Q1740997;Alexander Kreuter;A. Kreuter | Geheimrat A. Kreuter | Geheimrat Kreuter
 Q86533;Alexander Langsdorff;Alexander Dietrich Langsdorff | Sandro;1898;1946;German archaeologist and prehistorian, Nazi party, Kunstschutz (1898–1946);aliu;in ALIU-Berichten genannt (1944–1946)
 Q138527173;Alexandre Popoff;Alexandre Alexandrovich Popoff;;;Russian born French art dealer (b. 1885);aliu;in ALIU-Berichten genannt (1944–1946)
 Q84510192;Alfred Bödeker;Alfred Boedecker | Alfred Boedeker;;;art dealer;aliu;in ALIU-Berichten genannt (1944–1946)
-Q71987689;Alfred Daber;;1950;;art dealer;aliu;in ALIU-Berichten genannt (1944–1946)
-Q74128;Alfred Flechtheim;Galerie Flechtheim;1878;1937;German Jewish art dealer, persecuted by Nazis (1878-1937);verfolgung | restitution;dokumentierte NS-Verfolgung (§ 44 KGSG) | Bezug zu Entziehungs- oder Restitutionsfall
+Q71987689;Alfred Daber;;;;art dealer;aliu;in ALIU-Berichten genannt (1944–1946)
+Q74128;Alfred Flechtheim;Galerie Flechtheim;1878;1937;German Jewish art dealer, persecuted by Nazis (1878–1937);verfolgung | restitution;dokumentierte NS-Verfolgung (§ 44 KGSG) | Bezug zu Entziehungs- oder Restitutionsfall
 Q116157813;Alfred Flesche;Dr. Flesche;;;German director of LIRO Bank used for Nazi looting in the Netherlands;aliu;in ALIU-Berichten genannt (1944–1946)
 Q19336233;Alfred Lindon;Abner Lindenbaum | Alfred Lindenbaum;1867;1948;French Jewish art collector (1867-1948);restitution;Bezug zu Entziehungs- oder Restitutionsfall
 Q123054966;Alfred Zantop;;;;printer and art dealer;aliu;in ALIU-Berichten genannt (1944–1946)
@@ -222,7 +222,7 @@ Q51828076;Maria Schmidlin;Frau Schmidlin;;;German art dealer on ALIU Red Flag li
 Q90927;Marianne Breslauer;Marianne Alice Breslauer | Marianne Breslauer Feilchenfeldt | Marianne Breslauer-Feilchenfeldt | Marianne Feilchenfeldt | Marianne Feilchenfeldt-Breslauer;1909;2001;German photographer and art dealer (1909-2001);restitution;Bezug zu Entziehungs- oder Restitutionsfall
 Q100708933;Martin Fabiani;;1899;1989;French art dealer (1899–1989);aliu;in ALIU-Berichten genannt (1944–1946)
 Q84435384;Maurice Lagrand;;;;art dealer, principal buyer and agent for Joseph Mühlmann at Paris;aliu;in ALIU-Berichten genannt (1944–1946)
-Q1912453;Max Emden;Max J. Emden | Max James Emden;1874;1940;German Jewish merchant and art collector, persecuted by Nazis because Jewish (1874-1940);verfolgung | restitution;dokumentierte NS-Verfolgung (§ 44 KGSG) | Bezug zu Entziehungs- oder Restitutionsfall
+Q1912453;Max Emden;Max J. Emden | Max James Emden;1874;1940;German Jewish merchant and art collector, persecuted by Nazis because Jewish (1874–1940);verfolgung | restitution;dokumentierte NS-Verfolgung (§ 44 KGSG) | Bezug zu Entziehungs- oder Restitutionsfall
 Q62110;Max J. Friedländer;M.J. Friedländer | Max Friedlander | Max Jacob Friedländer | Max Jakob Friedländer;1867;1958;German curator and art historian (1867-1958);aliu;in ALIU-Berichten genannt (1944–1946)
 Q59213853;Max Kaganowitsch;Kaganowitsch | Kaganowitsche | Max Kaganovitch;1891;1978;Russian empire born, French Jewish sculptor and art collector, refugee from Nazis (1891-1978);verfolgung | restitution;dokumentierte NS-Verfolgung (§ 44 KGSG) | Bezug zu Entziehungs- oder Restitutionsfall
 Q1913457;Max Silberberg;Max Zilberberg | Sammlung Max Silberberg | Sammlung Silberberg;1878;;German Jewish entrepreneur and art collector (1878-1942) died Theresienstadt concentration camp;verfolgung | restitution;dokumentierte NS-Verfolgung (§ 44 KGSG) | Bezug zu Entziehungs- oder Restitutionsfall
@@ -254,7 +254,7 @@ Q19560718;Raoul Heilbronner;;1887;1941;German art dealer (1887-1941);aliu;in ALI
 Q66619187;Raphael Stora;R. Stora;1888;;art dealer (1888-1963);aliu;in ALIU-Berichten genannt (1944–1946)
 Q2029323;Raphaël Alibert;;1887;1963;French politician;aliu;in ALIU-Berichten genannt (1944–1946)
 Q59192187;Raphaël Gérard;Raphael Gerard | Raphael Louis Felix Gérard;1886;1963;French art dealer (1886-1963) active during German occupation of France;aliu | restitution;in ALIU-Berichten genannt (1944–1946) | Bezug zu Entziehungs- oder Restitutionsfall
-Q47487032;Raymond Nacenta;Raymond Nasenta;1950;1979;French art dealer, art historian;aliu;in ALIU-Berichten genannt (1944–1946)
+Q47487032;Raymond Nacenta;Raymond Nasenta;;1979;French art dealer, art historian;aliu;in ALIU-Berichten genannt (1944–1946)
 Q47461662;Richard Ernst;Professor Richard Ernst;;;art historian, museum director, member ERR;aliu;in ALIU-Berichten genannt (1944–1946)
 Q2158750;Robert Scholz;;1902;1981;chief adviser to Einsatzstab Reichsleiter Rosenberg in art matters, art historian, art journalist (1902 - 1981);aliu;in ALIU-Berichten genannt (1944–1946)
 Q97643754;Robert de Bolli;Marquis de Bolli | de Bolli, Marquis Robert;;;Italian art dealer;aliu;in ALIU-Berichten genannt (1944–1946)
@@ -263,7 +263,7 @@ Q20751600;Roland Balay;Roland Balaÿ | given away by roland balay | r. balay;190
 Q35134777;Rudolf Heinemann;Dr. Rudolf J. Heinemann | Dr. Rudolf Jakob Heinemann | Inc. Pinakos | Pinakos | R. Heinemann | Rudolf Heineman | Rudolf J Heinemann | Rudolf J. Heinemann | Rudolph Heinemann | Rudolph J Heinemann | Rudolph J. Heinemann | dr rudolph heinemann | dr. rudolf heinemann | inc pinakos | pinakos inc | pinakos inc. | rudolf heinemann;1901;1975;International art dealer, collector and adviser to Baron Hans Heinrich Thyssen-Bornemisza,(1901-1975);restitution;Bezug zu Entziehungs- oder Restitutionsfall
 Q112038024;Rudolf Melander Holzapfel;R. Holzapfel | R. Holzapfel-Ward | Rudolf Holzapfel | Rudolf Holzapfel-Ward | Rudolf Melander | Rudolf Melander Holzapfel-Ward | Rudolf Ward Holzapfel | Rudolph Holzapfel Ward | Ward Holzapfel;;;German-American art collector and dealer (1900 - 1982);aliu;in ALIU-Berichten genannt (1944–1946)
 Q2173667;Rudolf Ruscheweyh;Colonel Rudolf | Friedrich Ramstedt | Oberst Rudolf | Octogon-Trust | Rudolf Ruschewey | octogon-trust;1905;1954;German-Liechtensteiner arms dealer and Nazi spy;aliu;in ALIU-Berichten genannt (1944–1946)
-Q45320084;Rudolpha Begeer;Rudolpha Jacoba Maria Begeer;1914;2009;pro-German Dutch collaborationist art dealer (1914 - 2009);aliu;in ALIU-Berichten genannt (1944–1946)
+Q45320084;Rudolpha Begeer;R.J.M. Begeer | Rudolpha Jacoba Maria Begeer;1914;2009;Dutch pro-German collaborationist art dealer and garden designer (1914 - 2009);aliu;in ALIU-Berichten genannt (1944–1946)
 Q2630621;Salomon van Deventer;Sam van Deventer;1888;1972;Dutch art collector (1888-1972);aliu;in ALIU-Berichten genannt (1944–1946)
 Q120147409;Simeon Hirschland;;;;Berlin banker and art collector working in Geneva;aliu;in ALIU-Berichten genannt (1944–1946)
 Q15650453;Simon Meller;;1875;1949;Hungarian art historian (1875-1949);aliu;in ALIU-Berichten genannt (1944–1946)

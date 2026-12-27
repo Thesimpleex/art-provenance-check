@@ -38,6 +38,8 @@ ABFRAGEN = {
                   "{ ?p wdt:P793 ?e } UNION { ?p wdt:P1344 ?e } "
                   "VALUES ?e { wd:Q112029888 wd:Q48136 wd:Q105070530 wd:Q2763 } }",
 }
+JAHRGENAU = 9                       # Wikidata date precision: 9 = year, 8 = decade, 7 = century
+ALIU_SPAETESTENS_GEBOREN = 1930     # anyone born later was a child when the ALIU reports were written
 KENNUNG = {"User-Agent": "art-provenance-check/0.2 (+https://github.com/Thesimpleex/art-provenance-check)"}
 
 
@@ -69,13 +71,19 @@ def aus_wikidata() -> list:
 
             def jahr(prop: str) -> str:
                 for c in e.get("claims", {}).get(prop, []):
-                    zeit = c["mainsnak"].get("datavalue", {}).get("value", {}).get("time", "")
-                    if re.match(r"\+\d{4}", zeit):
+                    wert = c["mainsnak"].get("datavalue", {}).get("value", {})
+                    zeit = wert.get("time", "")
+                    # Wikidata stores "20th century" as 1950 with precision 7; only 9 (year) or finer is a real year
+                    if re.match(r"\+\d{4}", zeit) and wert.get("precision", 0) >= JAHRGENAU:
                         return zeit[1:5]
                 return ""
             beschreibung = (e.get("descriptions", {}).get("en") or e.get("descriptions", {}).get("de") or {}).get("value", "")
             reihe = [a for a in ("aliu", "verfolgung", "restitution") if a in arten[qid]]
-            zeilen.append([qid, name, " | ".join(sorted(aliasse)), jahr("P569"), jahr("P570"), beschreibung,
+            geboren = jahr("P569")
+            if "aliu" in reihe and geboren and int(geboren) > ALIU_SPAETESTENS_GEBOREN:
+                print(f"skipped {qid} {name}: born {geboren}, too late for a report of 1944–1946")
+                continue
+            zeilen.append([qid, name, " | ".join(sorted(aliasse)), geboren, jahr("P570"), beschreibung,
                            " | ".join(reihe), " | ".join(KATEGORIE[a] for a in reihe)])
     return sorted(zeilen, key=lambda z: z[1])
 
