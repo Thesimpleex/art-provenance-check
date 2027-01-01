@@ -1,4 +1,4 @@
-# Reference list for art-provenance-check: 291 people, built 2026-12-27
+# Reference list for art-provenance-check: 291 people, built 2027-01-01
 # Source: Wikidata (CC0), query in data/build_reference_list.py
 # Each entry is a research hint for provenance research, not a judgement about a person.
 wikidata;name;aliases;born;died;description;source_status;category
@@ -17,7 +17,7 @@ Q86533;Alexander Langsdorff;Alexander Dietrich Langsdorff | Sandro;1898;1946;Ger
 Q138527173;Alexandre Popoff;Alexandre Alexandrovich Popoff;;;Russian born French art dealer (b. 1885);aliu;in ALIU-Berichten genannt (1944–1946)
 Q84510192;Alfred Bödeker;Alfred Boedecker | Alfred Boedeker;;;art dealer;aliu;in ALIU-Berichten genannt (1944–1946)
 Q71987689;Alfred Daber;;;;art dealer;aliu;in ALIU-Berichten genannt (1944–1946)
-Q74128;Alfred Flechtheim;Galerie Flechtheim;1878;1937;German Jewish art dealer, persecuted by Nazis (1878–1937);verfolgung | restitution;dokumentierte NS-Verfolgung (§ 44 KGSG) | Bezug zu Entziehungs- oder Restitutionsfall
+Q74128;Alfred Flechtheim;Galerie Flechtheim;1878;1937;German-Jewish art dealer, persecuted by the German Nazis (1878–1937);verfolgung | restitution;dokumentierte NS-Verfolgung (§ 44 KGSG) | Bezug zu Entziehungs- oder Restitutionsfall
 Q116157813;Alfred Flesche;Dr. Flesche;;;German director of LIRO Bank used for Nazi looting in the Netherlands;aliu;in ALIU-Berichten genannt (1944–1946)
 Q19336233;Alfred Lindon;Abner Lindenbaum | Alfred Lindenbaum;1867;1948;French Jewish art collector (1867-1948);restitution;Bezug zu Entziehungs- oder Restitutionsfall
 Q123054966;Alfred Zantop;;;;printer and art dealer;aliu;in ALIU-Berichten genannt (1944–1946)
@@ -238,7 +238,7 @@ Q2908343;Olivier Allard;Baron Olivier Allard;1910;1981;Belgian art collector (19
 Q55680361;Oskar Reichel;Oscar Reichel;1869;1943;Austrian Jewish art collector persecuted by the Nazis (1869-1943);verfolgung | restitution;dokumentierte NS-Verfolgung (§ 44 KGSG) | Bezug zu Entziehungs- oder Restitutionsfall
 Q126093951;Oswald Rieckmann;;;;German Consul in Berne under Nazis;aliu;in ALIU-Berichten genannt (1944–1946)
 Q213615;Otto Abetz;Heinrich Otto Abetz | Otto Friedrich Abetz;1903;1958;Nazi Germany's ambassador to Vichy France during World War II, convicted of war crimes (1903–1958);aliu;in ALIU-Berichten genannt (1944–1946)
-Q19754058;Otto Kallir;Otto Kallir-Nirenstein | Otto Nirenstein;1894;1978;Art dealer and publisher (1894-1978);restitution;Bezug zu Entziehungs- oder Restitutionsfall
+Q19754058;Otto Kallir;Otto Kallir-Nirenstein;1894;1978;Art dealer and publisher (1894-1978);restitution;Bezug zu Entziehungs- oder Restitutionsfall
 Q47310686;Paul Cailleux;Marquis de Cayeux de Senarpont | Paul de Cailleux | Paul de Cayeux;1884;1964;French art dealer (1884-1964);aliu;in ALIU-Berichten genannt (1944–1946)
 Q30010447;Paul Graupe;;1881;1953;antiquarian bookseller and art dealer (1881-1953);aliu;in ALIU-Berichten genannt (1944–1946)
 Q13512883;Paul Lindpaintner;Otto Paul Lindpaintner | Otto Paul Lindpaintner d'Almeida | Paul Anton Maria Lindpaintner d’Almeida;1883;1969;German tennis player and art dealer (1883-1969);aliu;in ALIU-Berichten genannt (1944–1946)
